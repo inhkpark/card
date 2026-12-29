@@ -1,0 +1,23 @@
+BEGIN:VCARD
+VERSION:3.0
+N:박;인혁;;;
+FN:박인혁
+ORG:(주)한울이엔씨
+TITLE:대리
+TEL;TYPE=CELL,VOICE:010-6378-5426
+item1.TEL;TYPE=WORK,VOICE:033-345-9697
+item1.X-ABLabel:본사
+item2.TEL;TYPE=WORK,FAX:033-345-9698
+item2.X-ABLabel:본사 팩스
+item3.TEL;TYPE=WORK,VOICE:070-5214-0531
+item3.X-ABLabel:서울지사
+item4.TEL;TYPE=WORK,FAX:02-2249-6203
+item4.X-ABLabel:서울지사 팩스
+EMAIL;TYPE=WORK,INTERNET:ihdwg@naver.com
+item5.ADR;TYPE=WORK:;;중앙로 214\, 904호 (남양동);삼척시;강원특별자치도;25929;대한민국
+item5.X-ABLabel:본사
+item6.ADR;TYPE=WORK:;;성안로 176\, 2층 (길동);강동구;서울특별시;05354;대한민국
+item6.X-ABLabel:서울지사
+NOTE:HANWOOL Engineering & Consulting | 토목설계 · 건설사업관리 · 안전진단 · 전력감리
+URL:https://inhkpark.github.io/card/hanwool/
+END:VCARD

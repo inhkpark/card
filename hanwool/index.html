@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>박인혁 대리 | (주)한울이엔씨</title>
+  <meta name="description" content="(주)한울이엔씨 박인혁 대리 디지털 명함. 연락처 저장, 전화 연결, 본사·서울지사 오시는 길 안내." />
+
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://inhkpark.github.io/card/hanwool/" />
+  <meta property="og:title" content="박인혁 대리 | (주)한울이엔씨" />
+  <meta property="og:description" content="M 010-6378-5426 · 본사(삼척) 033-345-9697 · 서울지사 070-5214-0531" />
+  <meta property="og:image" content="https://inhkpark.github.io/card/hanwool/og-card.png" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+
+  <style>
+    :root {
+      --bg: #f1f3f8;
+      --bg-accent: radial-gradient(circle at 18% 0%, rgba(24,39,128,0.11), transparent 45%),
+                   radial-gradient(circle at 88% 100%, rgba(24,39,128,0.07), transparent 40%);
+      --card: #ffffff;
+      --surface: #f7f8fc;
+      --text: #1f2022;
+      --text-sub: #4a4d52;
+      --text-muted: #707482;
+      --accent: #182780;
+      --accent-deep: #101b5e;
+      --accent-soft: rgba(24,39,128,0.09);
+      --logo-fill: #182780;
+      --border: rgba(24,30,50,0.09);
+      --accent-line: rgba(24,39,128,0.38);
+      --shadow: 0 22px 54px -22px rgba(20,28,74,0.22), 0 4px 14px -4px rgba(20,28,74,0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101219;
+        --bg-accent: radial-gradient(circle at 18% 0%, rgba(108,132,245,0.15), transparent 45%);
+        --card: #181b25;
+        --surface: #202431;
+        --text: #f1f3f9;
+        --text-sub: #cdd2e3;
+        --text-muted: #939bb4;
+        --accent: #738bf5;
+        --accent-deep: #8ea2f8;
+        --accent-soft: rgba(115,139,245,0.15);
+        --logo-fill: #738bf5;
+        --border: rgba(255,255,255,0.09);
+        --accent-line: rgba(115,139,245,0.48);
+        --shadow: 0 24px 60px -24px rgba(0,0,0,0.80);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg);
+      background-image: var(--bg-accent);
+      color: var(--text);
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 40px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      display: block;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent) 0%, #5c72e0 55%, rgba(24,39,128,0.20) 100%);
+    }
+
+    .inner { padding: 28px 26px 24px; }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand-mark { width: 50px; height: 50px; flex-shrink: 0; }
+
+    .brand-ko {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: var(--text);
+      line-height: 1.25;
+    }
+
+    .brand-en {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 2px;
+      letter-spacing: 0.05px;
+    }
+
+    .brand-tags {
+      font-size: 11px;
+      color: var(--accent);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    .profile {
+      margin-top: 22px;
+      padding-left: 16px;
+      border-left: 2px solid var(--accent-line);
+    }
+
+    .name-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+    .name { font-size: 27px; font-weight: 800; letter-spacing: -0.8px; color: var(--text); }
+    .role { font-size: 14px; font-weight: 600; color: var(--accent); }
+    .name-en { font-size: 12.5px; color: var(--text-muted); margin-top: 5px; }
+
+    .cta-primary {
+      margin-top: 24px;
+      width: 100%;
+      border: 0;
+      border-radius: 14px;
+      background: var(--accent);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.12s ease;
+    }
+    .cta-primary:hover { background: var(--accent-deep); }
+    .cta-primary:active { transform: scale(0.985); }
+
+    .quick-grid {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .quick-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 6px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: var(--text-sub);
+      font-size: 11.5px;
+      font-weight: 600;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .quick-btn:hover { border-color: var(--accent-line); background: var(--accent-soft); color: var(--text); }
+    .quick-btn svg { width: 18px; height: 18px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    .info-list { margin-top: 20px; border-top: 1px solid var(--border); }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 2px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-label {
+      width: 18px;
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      padding-top: 1px;
+    }
+
+    .info-body { flex: 1; min-width: 0; }
+
+    .info-val {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+      line-height: 1.45;
+      word-break: keep-all;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .info-val:hover { color: var(--accent); }
+
+    .copy-btn {
+      flex-shrink: 0;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 3px 6px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .copy-btn:hover { color: var(--accent); background: var(--accent-soft); }
+
+    /* 본사·서울지사 카드 */
+    .offices { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+
+    .office-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 14px 12px;
+    }
+
+    .office-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .office-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .office-badge span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 10.5px;
+    }
+
+    .office-addr {
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.45;
+      word-break: keep-all;
+    }
+
+    .office-meta {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--text-sub);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+
+    .office-meta a { color: var(--text-sub); text-decoration: none; font-weight: 500; }
+    .office-meta a:hover { color: var(--accent); }
+    .office-meta strong { color: var(--accent); margin-right: 4px; font-weight: 700; }
+
+    .map-pills { margin-top: 9px; display: flex; gap: 6px; flex-wrap: wrap; }
+    .pill {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-sub);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .pill:hover { border-color: var(--accent-line); color: var(--accent); }
+
+    .footer-actions { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+    .ghost-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-sub);
+      border-radius: 11px;
+      padding: 11px 12px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .ghost-btn:hover { border-color: var(--accent-line); color: var(--text); }
+    .ghost-btn svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(20,24,42,0.94);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 30;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.52);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 40;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      width: 100%;
+      max-width: 300px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 22px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .modal h3 { font-size: 15.5px; font-weight: 700; color: var(--text); }
+    .modal p { font-size: 12px; color: var(--text-muted); margin-top: 4px; line-height: 1.45; }
+
+    .qr-box {
+      margin: 18px auto 16px;
+      width: 210px;
+      height: 210px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 10px;
+    }
+    .qr-box img { width: 100%; height: 100%; object-fit: contain; }
+    .qr-note { font-size: 12px; color: #555; line-height: 1.5; padding: 8px; }
+
+    .modal-close {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    a.cta-primary { text-decoration: none; }
+    .inapp-note { margin-top: 8px; font-size: 11.5px; color: var(--text-muted); text-align: center; }
+    @media (prefers-color-scheme: dark) { .cta-primary { color: #1f2022; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="박인혁 (주)한울이엔씨 디지털 명함">
+      <div class="inner">
+        <header class="brand">
+          <picture><source srcset="./logo-dark.png" media="(prefers-color-scheme: dark)" /><img class="brand-mark" src="./logo.png" alt="한울이엔씨 심볼" /></picture>
+          <div>
+            <div class="brand-ko">(주)한울이엔씨</div>
+            <div class="brand-en">HANWOOL Engineering &amp; Consulting</div>
+            <div class="brand-tags">토목설계 · 건설사업관리 · 안전진단 · 전력감리</div>
+          </div>
+        </header>
+
+        <div class="profile">
+          <div class="name-row">
+            <h1 class="name">박인혁</h1>
+            <span class="role">대리</span>
+          </div>
+          <div class="name-en">In Hyeok Park</div>
+        </div>
+
+        <a class="cta-primary" href="./park-inhyeok-hanwool.vcf">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <line x1="19" y1="8" x2="19" y2="14"/>
+            <line x1="22" y1="11" x2="16" y2="11"/>
+          </svg>
+          연락처 저장 (.vcf)
+        </a>
+        <p class="inapp-note" id="inappNote" hidden>저장이 안 되면 메뉴에서 '다른 브라우저로 열기'를 눌러 주세요.</p>
+
+        <nav class="quick-grid" aria-label="빠른 연락">
+          <a class="quick-btn" href="tel:010-6378-5426">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            휴대전화
+          </a>
+          <a class="quick-btn" href="sms:010-6378-5426">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            문자
+          </a>
+          <a class="quick-btn" href="mailto:ihdwg@naver.com">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            이메일
+          </a>
+          <a class="quick-btn" href="tel:033-345-9697">
+            <svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h1"/><path d="M9 13h1"/><path d="M9 17h1"/></svg>
+            본사
+          </a>
+        </nav>
+
+        <div class="info-list">
+          <div class="info-row">
+            <span class="info-label">M</span>
+            <div class="info-body">
+              <a class="info-val" href="tel:010-6378-5426">010-6378-5426</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="010-6378-5426" data-label="휴대전화 번호">복사</button>
+          </div>
+          <div class="info-row">
+            <span class="info-label">E</span>
+            <div class="info-body">
+              <a class="info-val" href="mailto:ihdwg@naver.com">ihdwg@naver.com</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="ihdwg@naver.com" data-label="이메일 주소">복사</button>
+          </div>
+        </div>
+
+        <!-- 본사 / 서울지사 -->
+        <div class="offices">
+          <div class="office-box">
+            <div class="office-head">
+              <div class="office-badge"><span>본</span>삼척 본사</div>
+              <button type="button" class="copy-btn" data-copy="(25929) 강원특별자치도 삼척시 중앙로 214, 904호 (남양동)" data-label="본사 주소">주소 복사</button>
+            </div>
+            <div class="office-addr">(25929) 강원특별자치도 삼척시 중앙로 214, 904호 (남양동)</div>
+            <div class="office-meta">
+              <span><strong>T</strong><a href="tel:033-345-9697">033-345-9697</a></span>
+              <span><strong>F</strong>033-345-9698</span>
+            </div>
+            <div class="map-pills">
+              <a class="pill" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%82%BC%EC%B2%99%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20214">네이버지도</a>
+              <a class="pill" target="_blank" rel="noopener" href="https://map.kakao.com/link/search/%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%82%BC%EC%B2%99%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20214">카카오맵</a>
+            </div>
+          </div>
+
+          <div class="office-box">
+            <div class="office-head">
+              <div class="office-badge"><span>지</span>서울지사</div>
+              <button type="button" class="copy-btn" data-copy="(05354) 서울특별시 강동구 성안로 176, 2층 (길동)" data-label="서울지사 주소">주소 복사</button>
+            </div>
+            <div class="office-addr">(05354) 서울특별시 강동구 성안로 176, 2층 (길동)</div>
+            <div class="office-meta">
+              <span><strong>T</strong><a href="tel:070-5214-0531">070-5214-0531</a></span>
+              <span><strong>F</strong>02-2249-6203</span>
+            </div>
+            <div class="map-pills">
+              <a class="pill" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%84%B1%EC%95%88%EB%A1%9C%20176">네이버지도</a>
+              <a class="pill" target="_blank" rel="noopener" href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%84%B1%EC%95%88%EB%A1%9C%20176">카카오맵</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-actions">
+          <button type="button" class="ghost-btn" id="shareBtn">
+            <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            명함 공유
+          </button>
+          <button type="button" class="ghost-btn" id="qrBtn">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 21h3"/></svg>
+            QR 보기
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+    <div class="modal">
+      <h3 id="qrTitle">모바일 명함 QR 코드</h3>
+      <p>카메라로 스캔하면 (주)한울이엔씨 명함 화면이 열립니다.</p>
+      <div class="qr-box"><img src="data:image/png;base64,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" alt="모바일 명함 QR 코드" /></div>
+      <button type="button" class="modal-close" id="qrClose">닫기</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toastEl = document.getElementById("toast");
+      var toastTimer;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 1800);
+      }
+
+      function copyText(text, label) {
+        var done = function () { showToast(label + "가 복사되었습니다"); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+        function fallbackCopy() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) {}
+          if (ok) { done(); } else { showToast("길게 눌러 복사해 주세요"); }
+          document.body.removeChild(ta);
+        }
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          copyText(btn.getAttribute("data-copy"), btn.getAttribute("data-label"));
+        });
+      });
+
+      if (/KAKAOTALK/i.test(navigator.userAgent)) document.getElementById("inappNote").hidden = false;
+
+      document.getElementById("shareBtn").addEventListener("click", function () {
+        var shareData = {
+          title: "박인혁 대리 | (주)한울이엔씨",
+          text: "(주)한울이엔씨 박인혁 대리 모바일 명함입니다.",
+          url: "https://inhkpark.github.io/card/hanwool/"
+        };
+        if (navigator.share) {
+          navigator.share(shareData).catch(function () {});
+        } else {
+          copyText(shareData.url, "명함 링크");
+        }
+      });
+
+      var qrModal = document.getElementById("qrModal");
+
+      document.getElementById("qrBtn").addEventListener("click", function () {
+        qrModal.classList.add("open");
+      });
+
+      function closeQr() { qrModal.classList.remove("open"); }
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeQr(); });
+      document.getElementById("qrClose").addEventListener("click", closeQr);
+      qrModal.addEventListener("click", function (e) { if (e.target === qrModal) closeQr(); });
+    })();
+  </script>
+</body>
+</html>

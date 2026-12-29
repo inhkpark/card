@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:박;인혁;;;
+FN:박인혁
+ORG:(주)하람엔지니어링
+TITLE:대리
+TEL;TYPE=CELL,VOICE:010-6378-5426
+TEL;TYPE=WORK,VOICE:033-432-9697
+TEL;TYPE=WORK,VOICE:02-2249-6201
+TEL;TYPE=WORK,FAX:033-432-9698
+EMAIL;TYPE=WORK,INTERNET:ihdwg@naver.com
+ADR;TYPE=WORK:;;신장대로 110\, 101호;홍천군 홍천읍;강원특별자치도;25138;대한민국
+NOTE:In Hyeok Park | 대표전화 033-432-9697 / 서울 02-2249-6201
+URL:https://inhkpark.github.io/card/haram/
+END:VCARD

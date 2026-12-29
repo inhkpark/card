@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:박;인혁;;;
+FN:박인혁
+ORG:강원길엔지니어링(주)
+TITLE:대리
+TEL;TYPE=CELL,VOICE:010-6378-5426
+TEL;TYPE=WORK,VOICE:033-241-2101
+TEL;TYPE=WORK,FAX:033-241-2105
+EMAIL;TYPE=WORK,INTERNET:ihdwg@naver.com
+ADR;TYPE=WORK:;;남춘천길 11 (퇴계동);춘천시;강원특별자치도;24370;대한민국
+URL:https://inhkpark.github.io/card/
+NOTE:Gangwon Gil Engineering Co.\, Ltd. | Assistant Manager | 대표전화 033-241-2101~2\,4
+END:VCARD
